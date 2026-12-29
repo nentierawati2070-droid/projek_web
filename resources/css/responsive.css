@@ -1,0 +1,98 @@
+/* animasi kartu publik: satu gerakan masuk sederhana */
+.hero-copy { animation: rise .7s both; }
+.hero-art { animation: rise .8s .15s both; }
+.reveal { animation: rise .55s both; }
+
+@media (max-width: 1100px) {
+    .card-grid { grid-template-columns: repeat(2, 1fr); }
+    .team-grid { grid-template-columns: repeat(3, 1fr); }
+    .quick-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav-links > a:not(.nav-cta):not(.nav-admin), .nav-group > button { padding: 8px 10px; font-size: .8rem; }
+    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 980px) {
+    /* menu publik jadi panel lipat */
+    .nav-toggle { display: grid; }
+    .nav-links {
+        position: absolute;
+        top: calc(100% + 6px);
+        left: 0; right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 2px;
+        padding: 12px;
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: var(--shadow);
+        border: 1px solid var(--line);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links > a:not(.nav-cta):not(.nav-admin), .nav-group > button { width: 100%; padding: 12px 14px; border-radius: 12px; }
+    .nav-group > button { justify-content: space-between; }
+    .nav-dropdown { position: static; display: none; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: 0; padding: 0 0 0 12px; }
+    .nav-group.open .nav-dropdown { display: block; }
+    .nav-cta { margin: 6px 0 0; text-align: center; padding: 13px; }
+    .nav-admin { margin: 6px auto 0; }
+
+    .hero-grid, .app-grid, .split-feature, .contact-grid, .eskul-card, .prose-layout { grid-template-columns: 1fr; }
+    .hero { padding: 54px 0 110px; }
+    .prose-layout aside { position: static; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .team-grid { grid-template-columns: repeat(2, 1fr); }
+    .eskul-visual { min-height: 240px; }
+    .cta-panel { flex-direction: column; align-items: flex-start; }
+    .section-dark { padding: 40px 26px; }
+    .phone { transform: none; }
+
+    /* admin: sidebar menjadi laci */
+    .admin-body { display: block; }
+    .sidebar { position: fixed; inset: 0 auto 0 0; transform: translateX(-100%); transition: transform .25s ease; box-shadow: 18px 0 40px rgba(0, 0, 0, .25); }
+    .sidebar.open { transform: none; }
+    .admin-topbar { padding: 10px 18px; }
+    .admin-topbar > button { display: grid; }
+    .admin-content { padding: 22px 18px 44px; }
+}
+
+@media (max-width: 720px) {
+    .section { padding: 46px 0; }
+    .card-grid, .vision-grid, .form-row, .form-grid, .eskul-content dl { grid-template-columns: 1fr; }
+    .section-head { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .quick-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+    .gallery-item:nth-child(6n + 1) { grid-column: span 2; }
+    .gallery-item:nth-child(6n + 4) { grid-column: span 2; }
+    .agenda-row { grid-template-columns: auto 1fr; padding: 18px; }
+    .agenda-row > svg { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom { flex-direction: column; }
+    .contact-info, .contact-form { padding: 24px; }
+    .eskul-content { padding: 26px 22px; }
+    .admin-heading { flex-direction: column; align-items: flex-start; }
+    .admin-heading.is-hero { padding: 26px 22px; }
+    .admin-form { padding: 20px; }
+    .detail-panel dl > div { grid-template-columns: 1fr; gap: 4px; }
+    .admin-topbar > div { display: none; }
+    .admin-topbar > a { margin-left: auto; }
+    .message-list > a { padding: 14px 16px; }
+    .message-list time { display: none; }
+    .login-card { padding: 34px 22px 26px; }
+    .team-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+}
+
+@media (max-width: 420px) {
+    .team-grid { grid-template-columns: 1fr; }
+}
+
+/* ===== 360 px: tidak ada scroll horizontal ===== */
+.contact-grid > *, .eskul-card > *, .prose-layout > *, .split-feature > * { min-width: 0; }
+.contact-list span, .contact-info p, .contact-info h2 { overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+    .row-item { flex-wrap: wrap; }
+    .row-main { flex: 1 1 150px; }
+    .row-actions { width: 100%; justify-content: flex-end; }
+    .row-item .date-chip { align-self: flex-start; }
+}
+.row-list { grid-template-columns: minmax(0, 1fr); }
+.row-list > li, .dash-grid > .admin-panel, .widget-form, .widget-form form { min-width: 0; }

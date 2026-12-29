@@ -1,0 +1,218 @@
+/* =====================================================
+   BERANDA — HERO
+   ===================================================== */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding: 76px 0 128px;
+    color: #fff;
+    background:
+        radial-gradient(900px 420px at 85% -10%, rgba(31, 157, 110, .35), transparent 60%),
+        linear-gradient(160deg, var(--green-800) 0%, var(--green-950) 100%);
+}
+.hero-grid { position: relative; display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+
+.hero-copy h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.05; color: #fff; margin-bottom: 20px; }
+.hero-copy > p { max-width: 520px; font-size: 1.04rem; line-height: 1.75; color: #c8e0d4; margin-bottom: 28px; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
+.hero-note { display: flex; align-items: center; gap: 14px; margin-top: 34px; }
+.hero-note p { margin: 0; font-size: .82rem; line-height: 1.5; color: #b5d3c4; }
+.hero-note strong { color: #fff; font-size: .9rem; }
+.avatar-stack { display: inline-flex; }
+.avatar-stack b {
+    display: grid;
+    place-items: center;
+    width: 38px; height: 38px;
+    margin-left: -10px;
+    border-radius: 50%;
+    background: var(--mint-200);
+    color: var(--green-900);
+    font-size: .95rem;
+    border: 2px solid var(--green-900);
+}
+.avatar-stack b:first-child { margin-left: 0; }
+.avatar-stack b:nth-child(2) { background: var(--peach); color: var(--orange); }
+.avatar-stack b:nth-child(3) { background: var(--gold); }
+
+.hero-art { display: grid; gap: 14px; }
+.arch {
+    position: relative;
+    padding: 34px 30px;
+    border-radius: 28px;
+    background: linear-gradient(160deg, rgba(255, 255, 255, .16), rgba(255, 255, 255, .06));
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2), 0 24px 50px rgba(0, 0, 0, .22);
+    backdrop-filter: blur(6px);
+}
+.arch-inner { text-align: center; }
+.crescent {
+    display: grid;
+    place-items: center;
+    width: 52px; height: 52px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .12);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .2);
+    color: var(--gold);
+    font-size: 1.5rem;
+}
+.arch blockquote { margin: 0; font-family: var(--serif); font-style: italic; font-size: 1.32rem; line-height: 1.55; color: #fff; }
+.arch cite { display: block; margin-top: 16px; font-family: var(--sans); font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
+
+.floating-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: #fff;
+    color: var(--ink);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .16);
+}
+.floating-card > svg { width: 40px; height: 40px; padding: 10px; border-radius: 12px; background: var(--peach); color: var(--orange); flex: none; }
+.floating-card > span:not(:only-child) { display: grid; line-height: 1.35; }
+.floating-card small { font-size: .66rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.floating-card strong { font-size: .94rem; color: var(--green-900); }
+.floating-card.value > span:first-child { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--green-900); color: var(--gold); font-size: 1.1rem; font-family: var(--serif); flex: none; }
+.floating-card.value p { margin: 0; font-size: .74rem; line-height: 1.45; color: var(--muted); }
+.floating-card.value b { color: var(--green-900); font-size: .86rem; }
+
+/* kartu akses cepat — menumpang di tepi bawah hero */
+.quick-section { position: relative; z-index: 2; margin-top: -64px; }
+.quick-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.quick-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    border-radius: var(--radius);
+    background: #fff;
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.quick-card:hover { transform: translateY(-4px); }
+.quick-card > span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; background: var(--mint-200); color: var(--green-800); }
+.quick-card:nth-child(2) > span { background: var(--peach); color: var(--orange); }
+.quick-card:nth-child(3) > span { background: #d9f0e3; color: var(--emerald); }
+.quick-card:nth-child(4) > span { background: var(--green-900); color: var(--gold); }
+.quick-card > span svg { width: 20px; height: 20px; }
+.quick-card h3 { font-family: var(--sans); font-size: 1rem; font-weight: 800; color: var(--green-900); margin: 0 0 3px; }
+.quick-card p { margin: 0; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+.quick-card > svg { position: absolute; top: 18px; right: 18px; width: 17px; height: 17px; color: #9db3a9; transition: color .15s ease, transform .15s ease; }
+.quick-card:hover > svg { color: var(--orange); transform: translate(2px, -2px); }
+
+/* =====================================================
+   BERANDA — PANEL GELAP "BERGERAK DALAM KEBAIKAN"
+   ===================================================== */
+.section-dark {
+    width: min(1180px, calc(100% - 40px));
+    margin: 24px auto;
+    padding: 56px 52px;
+    overflow: hidden;
+    border-radius: 28px;
+    color: #fff;
+    background: linear-gradient(150deg, var(--green-800), var(--green-950));
+    box-shadow: var(--shadow);
+}
+.section-dark > .container { position: relative; width: 100%; }
+.split-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.split-feature h2 { font-size: clamp(1.8rem, 3.4vw, 2.6rem); color: #fff; margin-bottom: 14px; }
+.split-feature p { color: #c0dccf; line-height: 1.75; margin-bottom: 26px; max-width: 460px; }
+
+.activity-stack { display: grid; gap: 12px; }
+.activity-stack > a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .08);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12);
+    transition: background-color .18s ease, transform .18s ease;
+}
+.activity-stack > a:hover { background: rgba(255, 255, 255, .15); transform: translateX(4px); }
+.activity-stack time { display: grid; place-items: center; min-width: 56px; padding: 8px 6px; border-radius: 12px; background: #fff; color: var(--green-900); font-family: var(--serif); font-size: 1.4rem; font-weight: 700; line-height: 1; text-align: center; }
+.activity-stack time small { font-family: var(--sans); font-size: .6rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--orange); margin-top: 3px; }
+.activity-stack > a > span { display: grid; flex: 1; line-height: 1.4; }
+.activity-stack > a > span small { font-size: .66rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--gold); }
+.activity-stack > a > span strong { font-size: .94rem; }
+.activity-stack > a > svg { width: 18px; height: 18px; color: #8fc0aa; }
+
+.cta-panel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 42px 46px;
+    overflow: hidden;
+    border-radius: 28px;
+    color: #fff;
+    background: linear-gradient(120deg, var(--green-900), var(--green-950));
+    box-shadow: var(--shadow);
+}
+.cta-panel > div:not(.pattern) { position: relative; }
+.cta-panel h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); color: #fff; margin-bottom: 8px; }
+.cta-panel p { margin: 0; color: #c0dccf; }
+.cta-panel .btn { position: relative; flex: none; background: var(--orange); color: #fff; box-shadow: 0 8px 20px rgba(184, 86, 15, .35); padding: 14px 24px; }
+.cta-panel .btn:hover { background: var(--orange-dark); }
+
+/* =====================================================
+   HALAMAN APLIKASI PRAYTIME
+   ===================================================== */
+.app-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 76px 0;
+    color: #fff;
+    min-height: 620px;
+    background:
+        radial-gradient(800px 400px at 90% 0%, rgba(31, 157, 110, .35), transparent 60%),
+        linear-gradient(160deg, var(--green-800), var(--green-950));
+}
+.app-grid { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 50px; align-items: center; }
+.app-badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; margin-bottom: 20px; border-radius: 999px; background: rgba(255, 255, 255, .12); color: #f3dfaa; font-size: .72rem; font-weight: 700; letter-spacing: .06em; }
+.app-badge svg { width: 14px; height: 14px; }
+.app-grid h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); color: #fff; margin-bottom: 8px; }
+.app-grid h2 { font-family: var(--serif); font-style: italic; font-weight: 600; font-size: clamp(1.3rem, 2.6vw, 1.8rem); color: var(--gold); margin-bottom: 16px; }
+.app-grid p { max-width: 520px; color: #c8e0d4; line-height: 1.75; margin-bottom: 26px; }
+.version { font-size: .8rem; font-weight: 700; color: #a6cbb9; }
+.feature-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.feature-list span { display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border-radius: 999px; background: rgba(255, 255, 255, .09); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14); font-size: .8rem; font-weight: 600; color: #e1f0e8; }
+.feature-list svg { width: 15px; height: 15px; color: var(--gold); }
+.app-hero .btn-muted { background: rgba(255, 255, 255, .12); color: #e1f0e8; }
+
+.phone-wrap { display: grid; place-items: center; }
+.phone { width: 288px; padding: 12px; border-radius: 42px; background: #031d16; box-shadow: 0 40px 70px rgba(0, 0, 0, .4), inset 0 0 0 2px rgba(255, 255, 255, .12); transform: rotate(3deg); }
+.phone-top { width: 90px; height: 22px; margin: 0 auto 8px; border-radius: 0 0 14px 14px; background: #031d16; }
+.phone-screen { display: grid; justify-items: center; gap: 4px; padding: 26px 20px 24px; border-radius: 32px; background: linear-gradient(170deg, var(--green-700), var(--green-900)); text-align: center; }
+.phone-date { font-size: .7rem; font-weight: 700; color: #b9d9ca; margin-bottom: 14px; }
+.prayer-icon { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: rgba(255, 255, 255, .12); color: var(--gold); font-size: 1.9rem; margin-bottom: 10px; }
+.phone-screen small { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #a6cbb9; }
+.phone-screen h3 { font-family: var(--serif); font-size: 1.9rem; letter-spacing: .08em; color: #fff; margin: 0; }
+.phone-screen > strong { font-family: var(--serif); font-size: 3.2rem; line-height: 1.1; color: var(--gold); }
+.prayer-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: 100%; margin-top: 18px; }
+.prayer-row span { padding: 10px 4px; border-radius: 12px; background: rgba(255, 255, 255, .1); font-size: .66rem; font-weight: 600; color: #b9d9ca; line-height: 1.5; }
+.prayer-row b { font-size: .84rem; color: #fff; }
+
+/* daftar jadwal beranda: tampil semua yang akan datang, bisa digulir */
+.activity-stack { max-height: 430px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .3) transparent; }
+.activity-stack .when { flex: none; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, .14); font-style: normal; font-size: .68rem; font-weight: 800; color: #f3dfaa; white-space: nowrap; }
+
+/* foto hero opsional di kartu kutipan */
+.arch.has-photo { background: linear-gradient(rgba(5, 43, 33, .68), rgba(5, 43, 33, .82)), var(--hero-photo) center / cover; }
+.brand-mark img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.footer-social { display: flex; gap: 8px; margin-top: 16px; }
+.footer-social a { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: rgba(255, 255, 255, .08); color: #cfe6da; }
+.footer-social a:hover { background: var(--gold); color: #1c1500; }
+.footer-social svg { width: 17px; height: 17px; }
+
+/* ikon media sosial: logo masing-masing, warna merek saat disorot */
+.footer-social a { width: 40px; height: 40px; }
+.footer-social .social-instagram:hover { background: #d6249f; color: #fff; }
+.footer-social .social-youtube:hover { background: #ff0000; color: #fff; }
+.footer-social .social-facebook:hover { background: #1877f2; color: #fff; }
+.footer-social .social-tiktok:hover { background: #fff; color: #010101; }
+.footer-social .social-whatsapp:hover { background: #25d366; color: #fff; }

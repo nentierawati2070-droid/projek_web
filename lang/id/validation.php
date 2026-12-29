@@ -1,0 +1,48 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'email' => 'Format :attribute tidak valid.',
+    'url' => 'Format :attribute tidak valid. Awali dengan https://',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'numeric' => ':attribute harus berupa angka.',
+    'array' => ':attribute tidak valid.',
+    'boolean' => ':attribute tidak valid.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'date_format' => 'Format :attribute harus :format.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'unique' => ':attribute sudah dipakai.',
+    'image' => ':attribute harus berupa gambar.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'mimetypes' => ':attribute harus berformat: :values.',
+    'between' => [
+        'numeric' => ':attribute harus antara :min dan :max.',
+        'string' => ':attribute harus antara :min dan :max karakter.',
+        'file' => ':attribute harus antara :min dan :max KB.',
+        'array' => ':attribute harus memiliki :min sampai :max item.',
+    ],
+    'max' => [
+        'numeric' => ':attribute tidak boleh lebih dari :max.',
+        'string' => ':attribute tidak boleh lebih dari :max karakter.',
+        'file' => 'Ukuran :attribute tidak boleh lebih dari :max KB.',
+        'array' => ':attribute tidak boleh lebih dari :max item.',
+    ],
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+        'file' => 'Ukuran :attribute minimal :min KB.',
+        'array' => ':attribute minimal memiliki :min item.',
+    ],
+    'uploaded' => ':attribute gagal diunggah.',
+    'attributes' => [
+        'title' => 'Judul', 'name' => 'Nama', 'text' => 'Teks pengumuman', 'body' => 'Isi', 'excerpt' => 'Ringkasan',
+        'category' => 'Kategori', 'event_at' => 'Tanggal & jam', 'start_at' => 'Waktu mulai', 'location' => 'Lokasi',
+        'description' => 'Keterangan', 'taken_at' => 'Tanggal foto', 'email' => 'Email', 'password' => 'Kata sandi',
+        'subject' => 'Subjek', 'message' => 'Pesan', 'phone' => 'Telepon', 'address' => 'Alamat', 'tagline' => 'Tagline',
+        'profil_tagline' => 'Tagline', 'sort_order' => 'Urutan', 'starts_at' => 'Mulai tayang', 'ends_at' => 'Selesai tayang',
+        'version' => 'Versi', 'download_url' => 'Tautan unduh', 'city' => 'Kota', 'lat' => 'Lintang', 'lng' => 'Bujur',
+        'timezone' => 'Zona waktu', 'mode' => 'Mode', 'method' => 'Metode', 'images' => 'Foto', 'position' => 'Jabatan', 'bio' => 'Profil singkat',
+    ],
+];
